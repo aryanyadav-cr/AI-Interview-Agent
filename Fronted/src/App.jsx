@@ -3,6 +3,9 @@ import { Link, Routes, Route } from 'react-router-dom'
 import Home from './pages/Home.jsx'
 import Auth from './pages/Auth.jsx'
 
+
+export const serverUrl = "Backdend url"
+
 function App() {
   return (
     <Routes>
