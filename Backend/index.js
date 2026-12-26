@@ -6,8 +6,8 @@ import cors from "cors"
 import authRouter from "./routes/auth.route.js"
 import userRouter from "./routes/user.route.js"
 const app = express()
-app.use(coers({
-    origin:"Fronted url",
+app.use(cors({
+    origin:"http://localhost:5173/",
     Credential:true
 }))
 

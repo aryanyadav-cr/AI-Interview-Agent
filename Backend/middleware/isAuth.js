@@ -1,4 +1,4 @@
-import { verify } from "jsonwebtoken"
+import  verify  from "jsonwebtoken"
 import jwt from "jsonwebtoken"
 
 const isAuth = async(req  ,res,next)=>{
